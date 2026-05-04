@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honey | Premium Content</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Logos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-gold: #d4af37;
+            --bright-gold: #ffdf00;
+            --neon-blue: #00f2ff;
+            --discord-color: #5865F2;
+            --bg-dark: #070707;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            background-image: 
+                radial-gradient(at 10% 10%, rgba(212, 175, 55, 0.2) 0px, transparent 40%),
+                radial-gradient(at 90% 90%, rgba(0, 242, 255, 0.15) 0px, transparent 40%);
+            background-attachment: fixed;
+            color: #fff;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .profile-wrapper {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 25px;
+        }
+
+        .img-main {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid var(--primary-gold);
+            object-fit: cover;
+            box-shadow: 0 0 35px rgba(212, 175, 55, 0.6);
+        }
+
+        .img-dog {
+            position: absolute;
+            bottom: 5px;
+            right: 5px;
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            object-fit: cover;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.8);
+        }
+
+        h1 {
+            font-size: 38px;
+            font-weight: 900;
+            margin: 10px 0 5px;
+            background: linear-gradient(45deg, #fff, var(--bright-gold), #fff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            font-weight: 800;
+            letter-spacing: 2px;
+            margin-bottom: 35px;
+            background: linear-gradient(to right, var(--neon-blue), #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+        }
+
+        .service-box {
+            display: grid;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .service-item {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            padding: 20px;
+            border-radius: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-weight: 800;
+            font-size: 16px;
+        }
+
+        .item-1 { color: var(--bright-gold); border-left: 5px solid var(--primary-gold); }
+        .item-2 { color: var(--neon-blue); border-left: 5px solid var(--neon-blue); }
+        .item-3 { color: #ff69b4; border-left: 5px solid #ff69b4; }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 20px;
+            text-decoration: none;
+            font-weight: 900;
+            font-size: 17px;
+            text-transform: uppercase;
+            animation: float 4s ease-in-out infinite;
+            transition: all 0.3s ease;
+        }
+
+        .btn-tg { background: #ffffff; color: #000; box-shadow: 0 0 25px rgba(255,255,255,0.2); }
+        .btn-discord { background: var(--discord-color); color: #fff; box-shadow: 0 10px 30px rgba(88, 101, 242, 0.4); animation-delay: 2s; }
+
+        .btn:hover { transform: scale(1.05); filter: brightness(1.2); }
+
+        .footer { margin-top: 50px; font-size: 13px; font-weight: 700; opacity: 0.5; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="profile-wrapper">
+            <!-- আপনার দেয়া URL অনুযায়ী মেইন ছবি -->
+            <img src="https://cdn.corenexis.com/files/c/7966513720.jpg" alt="Honey" class="img-main">
+            
+            <!-- রিয়েল ডগ ছবির URL -->
+            <img src="https://images.dog.ceo/breeds/retriever-golden/n02099601_3004.jpg" alt="Dog" class="img-dog">
+        </div>
+
+        <h1>Honey ❤️</h1>
+        <div class="subtitle">Premium Content • Luxury Fun</div>
+        
+        <div class="service-box">
+            <div class="service-item item-1">✨ EXCLUSIVE DOG VIDEO</div>
+            <div class="service-item item-2">📹 LIVE FACETIME SESSION</div>
+            <div class="service-item item-3">💎 GFE & CUSTOM CONTENT</div>
+        </div>
+
+        <a href="https://t.me/moeba31" target="_blank" class="btn btn-tg">
+            <i class="fa-brands fa-telegram"></i> MESSAGE ON TELEGRAM
+        </a>
+
+        <a href="https://discord.com/users/honey783" target="_blank" class="btn btn-discord">
+            <i class="fa-brands fa-discord"></i> ADD ON DISCORD
+        </a>
+
+        <div class="footer">SECURE • PRIVATE • 2026</div>
+    </div>
+
+</body>
+</html>
